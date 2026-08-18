@@ -1,0 +1,6 @@
+{
+  "name": "Ciam Si 3D & Ramalan Peruntungan",
+  "description": "Aplikasi ramalan Ciam Si 3D interaktif klenteng dengan ramalan peruntungan, tebak usia, analisis shio & ciong, serta perhitungan weton jawa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
